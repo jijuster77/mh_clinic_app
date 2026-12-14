@@ -1,0 +1,15 @@
+{
+ "name": "Dr. Manjusha Shamlet's Clinic – Book Appointment",
+ "short_name": "M&H Clinic",
+ "description": "Book an Evening OP appointment with Dr. Manjusha Shamlet, Mananthavady.",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#f4f7f4",
+ "theme_color": "#264336",
+ "icons": [
+  {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+  {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+ ]
+}
